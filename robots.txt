@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://noraghastudio.github.io/qassim-hangars/sitemap.xml
